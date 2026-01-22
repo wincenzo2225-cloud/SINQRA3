@@ -1,0 +1,6 @@
+{
+  "appId": "com.sinqira.app",
+  "appName": "SINQIRA",
+  "webDir": "dist/public",
+  "bundledWebRuntime": false
+}
